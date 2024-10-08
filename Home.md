@@ -99,7 +99,7 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
    ```bash
    sudo docker run -p 3000:3000 nithish742/smartlensai:1.0
 
-###EC2 Screenshots:
+### EC2 Screenshots:
 - **EC2 Properties Page**  
 <img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/052782ef-f0b3-46a7-94f0-9affdbc59b77">
 
@@ -115,6 +115,7 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 ---
 
 ## Accessing the Hosted Website
+After enabling static website hosting, AWS will provide an **Endpoint URL** under the **Static Website Hosting** section in the **Properties** tab. This URL is where your static website will be accessible.
 - **Website hosted on EC2**  
 
 <img width="1000" alt="Screenshot 2024-10-08 at 9 00 51 AM" src="https://github.com/user-attachments/assets/ee711380-5fdf-4483-b1c8-6dc98e5c1823">
@@ -122,6 +123,21 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 - **About Page**  
 <img width="800" alt="Screenshot 2024-10-08 at 9 00 51 AM" src="https://github.com/user-attachments/assets/74ec8d74-d054-4b5c-a44e-320e87e6c9fe">
+
+---
+
+## **Special Issue 1**
+
+[Special_Issue_1.pdf](https://github.com/user-attachments/files/17290008/Special_Issue_1.pdf)
+
+---
+
+## **Special Issue 2**
+
+[Special_Issue_2.pdf](https://github.com/user-attachments/files/17290042/Special_Issue_2.pdf)
+
+---
+
 
 
 
