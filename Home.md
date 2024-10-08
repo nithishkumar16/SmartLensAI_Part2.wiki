@@ -4,8 +4,8 @@
 The frontend is developed using HTML, CSS, JavaScript, and Bootstrap. Docker is used to containerize the application, and the project is hosted on an EC2 instance.
 
 ## Video Tutorial
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/_1cygE1WyyI/0.jpg)](https://www.youtube.com/watch?v=_1cygE1WyyI)
 
-[Youtube Video](https://github.com/nithishkumar16/SmartLensAI_Part2/wiki)
 
 ## Table of Contents
 - [Source Code](#source-code)
@@ -36,34 +36,37 @@ Steps to Set Up and Run the Application
 1. **Build Docker Image:**
 
    ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
+   docker build -t nithish742/smartlensai:1.0 
 
-2. **Tag Docker Image:**
-   ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
-
-3. **Create a Remote DockerHub Repository:**
+2. **Create a Remote DockerHub Repository:**
 
    ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
+   docker create repo nithish742/smartlensai 
 
 4. **Push Docker Image to DockerHub:**
    ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
+   docker push nithish742/smartlensai:1.0
 
 5. **Pull Docker Image:**
 
    ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
+   docker pull nithish742/smartlensai:1.0
 
 6. **Run Docker Container:**
    ```bash
-   docker build -t indraneel123456/food-recognition-frontend:latest 
+   docker run -d -p 3000:3000 nithish742/smartlensai:1.0
 
 ### Screenshots:
 - **Docker Hub Commands**  
+<img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/0a541ecb-dd3f-43ad-8a1f-346ac7088377">
+
 - **Docker Hub Repositories**  
+<img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/db3e616e-b27e-46db-9677-4c8ee7208b6b">
+
+
 - **Docker Hub Tag Information**  
+<img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/186aa068-c0e0-4dc8-b5f1-331a5c797d16">
+
 
 
   
@@ -72,17 +75,46 @@ Steps to Set Up and Run the Application
 ## EC2 Setup
 Follow these steps to set up and configure your EC2 instance for running Docker containers:
 
-# Login to EC2 instance
-ssh -i "project1_part_2.pem" ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com
+1. **Update EC2 instance:**
 
-# Update EC2 System
-sudo yum update -y
+   ```bash
+   sudo apt update 
 
-# Install Docker
-sudo amazon-linux-extras install docker
+2. **Install Docker:**
 
-# Start Docker Service
-sudo service docker start
+   ```bash
+   sudo apt install docker.io
 
-# Add EC2 user to Docker group
-sudo usermod -aG docker ec2-user
+4. **Check Docker service status:**
+   ```bash
+   sudo service docker status
+
+5. **List running Docker containers and images:**
+
+   ```bash
+   sudo docker ps
+   sudo docker images
+
+6. **Run Docker Container:**
+   ```bash
+   sudo docker run -p 3000:3000 nithish742/smartlensai:1.0
+
+###EC2 Screenshots:
+- **EC2 Properties Page**  
+<img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/052782ef-f0b3-46a7-94f0-9affdbc59b77">
+
+- **EC2 Security Page**  
+<img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/57645fa7-7ecf-4dff-a5a3-fa9c2fdc741f">
+
+- **EC2 Terminal**  
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/7370d883-7831-4b9d-ba03-a82303a6d48e">
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/b5a3c020-7159-4fd6-93ed-a11f7305eb8f">
+#Compiled successfully on http://172.17.0.2:3000.
+
+
+
+---
+
+## Accessing the Hosted Website
+
+
