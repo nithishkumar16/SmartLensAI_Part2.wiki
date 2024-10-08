@@ -107,14 +107,22 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 <img width="700" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/57645fa7-7ecf-4dff-a5a3-fa9c2fdc741f">
 
 - **EC2 Terminal**  
-<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/7370d883-7831-4b9d-ba03-a82303a6d48e">
 <img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/b5a3c020-7159-4fd6-93ed-a11f7305eb8f">
-#Compiled successfully on http://172.17.0.2:3000.
+<img width="600" alt="Screenshot 2024-10-08 at 8 58 59 AM" src="https://github.com/user-attachments/assets/1b1d3c3a-7dab-44d5-8d93-1d0f4835e8a9">
 
 
 
 ---
 
 ## Accessing the Hosted Website
+- **Website hosted on EC2**  
+
+<img width="1000" alt="Screenshot 2024-10-08 at 9 00 51 AM" src="https://github.com/user-attachments/assets/ee711380-5fdf-4483-b1c8-6dc98e5c1823">
+
+
+- **About Page**  
+<img width="800" alt="Screenshot 2024-10-08 at 9 00 51 AM" src="https://github.com/user-attachments/assets/74ec8d74-d054-4b5c-a44e-320e87e6c9fe">
+
+
 
 
