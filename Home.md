@@ -5,7 +5,7 @@ The frontend is developed using HTML, CSS, JavaScript, and Bootstrap. Docker is 
 
 ## Video Tutorial
 
-[![IMAGE ALT TEXT HERE]()
+[Youtube Video](https://github.com/nithishkumar16/SmartLensAI_Part2/wiki)
 
 ## Table of Contents
 - [Source Code](#source-code)
