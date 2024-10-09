@@ -128,13 +128,13 @@ After enabling static website hosting, AWS will provide an **Endpoint URL** unde
 
 ## **Special Issue 1**
 
-[Special_Issue_1.pdf](https://github.com/user-attachments/files/17290008/Special_Issue_1.pdf)
+[Special Issue 1.pdf](https://github.com/user-attachments/files/17301032/Special.Issue.1.pdf)
 
 ---
 
 ## **Special Issue 2**
 
-[Special_Issue_2.pdf](https://github.com/user-attachments/files/17290042/Special_Issue_2.pdf)
+[Special Issue 2.pdf](https://github.com/user-attachments/files/17301034/Special.Issue.2.pdf)
 
 ---
 
